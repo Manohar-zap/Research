@@ -28295,15 +28295,747 @@
           }
         }
       ]
+    },
+    {
+      "experiment_version": "grid-v2",
+      "run_at_ist": "2026-12-17T01:54:19.116788+05:30",
+      "latest_data_date": "2026-12-16",
+      "interval": "15m",
+      "common_session_dates": 61,
+      "variant_count": 20,
+      "status": "NOT_QUALIFIED",
+      "selected_variant": {
+        "id": "orb_f5_s13_stop1_r1.5_vol1",
+        "strategy": "OPENING_RANGE_BREAKOUT",
+        "ema_fast": 5,
+        "ema_slow": 13,
+        "stop_atr": 1.0,
+        "target_r": 1.5,
+        "volume_multiplier": 1.0,
+        "deviation_atr": 0.0,
+        "rsi_max": 0.0
+      },
+      "training_metrics": {
+        "n": 26,
+        "net": -257.2452925240701,
+        "return": -0.25724529252407013,
+        "winrate": 42.30769230769231,
+        "avg": -9.894049712464236,
+        "pf": 0.7894904946505976,
+        "dd": 0.4378957975146914,
+        "costs": 633.9713144269671
+      },
+      "validation_metrics": {
+        "n": 10,
+        "net": 117.00081208927568,
+        "return": 0.1170008120892757,
+        "winrate": 60.0,
+        "avg": 11.700081208927568,
+        "pf": 1.2786727361818797,
+        "dd": 0.16495032431304577,
+        "costs": 245.9720874629597
+      },
+      "holdout_metrics": {
+        "n": 6,
+        "net": 282.0226174086682,
+        "return": 0.28202261740866824,
+        "winrate": 83.33333333333334,
+        "avg": 47.00376956811137,
+        "pf": 3.916957834311203,
+        "dd": 0.09655852948641568,
+        "costs": 144.83772912346137
+      },
+      "validation_rankings": [
+        {
+          "rank": 1,
+          "variant": {
+            "id": "orb_f5_s13_stop1_r1.5_vol1",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 5,
+            "ema_slow": 13,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 1.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 26,
+            "net": -257.2452925240701,
+            "return": -0.25724529252407013,
+            "winrate": 42.30769230769231,
+            "avg": -9.894049712464236,
+            "pf": 0.7894904946505976,
+            "dd": 0.4378957975146914,
+            "costs": 633.9713144269671
+          },
+          "validation": {
+            "n": 10,
+            "net": 117.00081208927568,
+            "return": 0.1170008120892757,
+            "winrate": 60.0,
+            "avg": 11.700081208927568,
+            "pf": 1.2786727361818797,
+            "dd": 0.16495032431304577,
+            "costs": 245.9720874629597
+          }
+        },
+        {
+          "rank": 2,
+          "variant": {
+            "id": "vwapema_f9_s21_stop1_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 24,
+            "net": -207.43934463174296,
+            "return": -0.20743934463174296,
+            "winrate": 37.5,
+            "avg": -8.643306026322623,
+            "pf": 0.8160233189248877,
+            "dd": 0.5608229395848245,
+            "costs": 584.7856254108974
+          },
+          "validation": {
+            "n": 9,
+            "net": 78.64623205348148,
+            "return": 0.0786462320534815,
+            "winrate": 44.44444444444444,
+            "avg": 8.738470228164608,
+            "pf": 1.1856305569843582,
+            "dd": 0.21283470101869217,
+            "costs": 221.38101142447334
+          }
+        },
+        {
+          "rank": 3,
+          "variant": {
+            "id": "vwapema_f8_s20_stop1.25_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 8,
+            "ema_slow": 20,
+            "stop_atr": 1.25,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 30,
+            "net": -653.082832113532,
+            "return": -0.653082832113532,
+            "winrate": 36.666666666666664,
+            "avg": -21.769427737117734,
+            "pf": 0.5936863869806085,
+            "dd": 0.8829162645220058,
+            "costs": 725.7653871759687
+          },
+          "validation": {
+            "n": 13,
+            "net": 18.831025382996092,
+            "return": 0.01883102538299609,
+            "winrate": 38.46153846153847,
+            "avg": 1.4485404140766225,
+            "pf": 1.0362947671749383,
+            "dd": 0.20199488395638895,
+            "costs": 321.29325745391844
+          }
+        },
+        {
+          "rank": 4,
+          "variant": {
+            "id": "vwapema_f5_s13_stop1_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 5,
+            "ema_slow": 13,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 49,
+            "net": -57.86379978757391,
+            "return": -0.05786379978757391,
+            "winrate": 42.857142857142854,
+            "avg": -1.180893873215794,
+            "pf": 0.9768174242579989,
+            "dd": 1.2996951810798782,
+            "costs": 1195.5487859440059
+          },
+          "validation": {
+            "n": 22,
+            "net": 136.4133618183388,
+            "return": 0.13641336181833882,
+            "winrate": 45.45454545454545,
+            "avg": 6.200607355379037,
+            "pf": 1.1290347008489092,
+            "dd": 0.3396364995935394,
+            "costs": 544.4726944319337
+          }
+        },
+        {
+          "rank": 5,
+          "variant": {
+            "id": "vwapema_f9_s21_stop1.5_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.5,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 24,
+            "net": 224.56239290673346,
+            "return": 0.22456239290673347,
+            "winrate": 45.83333333333333,
+            "avg": 9.356766371113894,
+            "pf": 1.2343203774360363,
+            "dd": 0.39347822517562064,
+            "costs": 585.0017343341283
+          },
+          "validation": {
+            "n": 9,
+            "net": -22.417876053947683,
+            "return": -0.022417876053947683,
+            "winrate": 44.44444444444444,
+            "avg": -2.4908751171052983,
+            "pf": 0.9355768695595055,
+            "dd": 0.2518252372502505,
+            "costs": 221.33045409175327
+          }
+        },
+        {
+          "rank": 6,
+          "variant": {
+            "id": "vwapema_f9_s21_stop1_r1.5",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 24,
+            "net": -453.7588897105749,
+            "return": -0.45375888971057493,
+            "winrate": 37.5,
+            "avg": -18.90662040460729,
+            "pf": 0.5975640267979088,
+            "dd": 0.7062108213193584,
+            "costs": 584.6624040276664
+          },
+          "validation": {
+            "n": 10,
+            "net": -95.26268099975368,
+            "return": -0.09526268099975368,
+            "winrate": 40.0,
+            "avg": -9.526268099975368,
+            "pf": 0.7924619132288874,
+            "dd": 0.21302262851573445,
+            "costs": 245.45329379272462
+          }
+        },
+        {
+          "rank": 7,
+          "variant": {
+            "id": "vwapema_f5_s13_stop1_r1.5",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 5,
+            "ema_slow": 13,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 52,
+            "net": -658.2855224388943,
+            "return": -0.6582855224388943,
+            "winrate": 44.230769230769226,
+            "avg": -12.659336969978737,
+            "pf": 0.7552701051005531,
+            "dd": 1.1886335473895888,
+            "costs": 1267.9620315834297
+          },
+          "validation": {
+            "n": 22,
+            "net": -83.56788169488406,
+            "return": -0.08356788169488406,
+            "winrate": 50.0,
+            "avg": -3.798540077040185,
+            "pf": 0.9199920226532391,
+            "dd": 0.3691075455071682,
+            "costs": 543.1471384442926
+          }
+        },
+        {
+          "rank": 8,
+          "variant": {
+            "id": "orb_f5_s13_stop1_r2_vol1.2",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 5,
+            "ema_slow": 13,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 1.2,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 21,
+            "net": 103.84312669003609,
+            "return": 0.10384312669003608,
+            "winrate": 42.857142857142854,
+            "avg": 4.944910794763623,
+            "pf": 1.1131455407242272,
+            "dd": 0.19956050608937198,
+            "costs": 512.8073782920418
+          },
+          "validation": {
+            "n": 7,
+            "net": 190.68290339895725,
+            "return": 0.19068290339895724,
+            "winrate": 57.14285714285714,
+            "avg": 27.240414771279607,
+            "pf": 1.64973037943297,
+            "dd": 0.29206597346249347,
+            "costs": 173.13220937523477
+          }
+        },
+        {
+          "rank": 9,
+          "variant": {
+            "id": "orb_f9_s21_stop1_r2_vol1.2",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 1.2,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 9,
+            "net": -266.74483479963646,
+            "return": -0.26674483479963645,
+            "winrate": 33.33333333333333,
+            "avg": -29.638314977737384,
+            "pf": 0.42277803315914847,
+            "dd": 0.2861123498633131,
+            "costs": 219.7084316885812
+          },
+          "validation": {
+            "n": 4,
+            "net": -106.60692585100476,
+            "return": -0.10660692585100476,
+            "winrate": 50.0,
+            "avg": -26.65173146275119,
+            "pf": 0.47014320400179416,
+            "dd": 0.10660692585101061,
+            "costs": 98.24782114955357
+          }
+        },
+        {
+          "rank": 10,
+          "variant": {
+            "id": "orb_f9_s21_stop1.5_r2_vol1.5",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.5,
+            "target_r": 2.0,
+            "volume_multiplier": 1.5,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 7,
+            "net": -261.16038380214155,
+            "return": -0.2611603838021415,
+            "winrate": 28.57142857142857,
+            "avg": -37.30862625744879,
+            "pf": 0.351040235197185,
+            "dd": 0.26116038380215467,
+            "costs": 171.0886151776995
+          },
+          "validation": {
+            "n": 2,
+            "net": -92.2741869822924,
+            "return": -0.0922741869822924,
+            "winrate": 50.0,
+            "avg": -46.1370934911462,
+            "pf": 0.3503100275828991,
+            "dd": 0.14195740087461883,
+            "costs": 49.68380481501988
+          }
+        },
+        {
+          "rank": 11,
+          "variant": {
+            "id": "orb_f9_s21_stop1_r1.5_vol1",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 1.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 9,
+            "net": -326.71467793056405,
+            "return": -0.3267146779305641,
+            "winrate": 33.33333333333333,
+            "avg": -36.301630881173786,
+            "pf": 0.2930064076685449,
+            "dd": 0.32671467793057674,
+            "costs": 219.67843176705497
+          },
+          "validation": {
+            "n": 6,
+            "net": -65.39009182793569,
+            "return": -0.06539009182793569,
+            "winrate": 50.0,
+            "avg": -10.898348637989281,
+            "pf": 0.7719841951182634,
+            "dd": 0.19233943962806369,
+            "costs": 146.13817467008317
+          }
+        },
+        {
+          "rank": 12,
+          "variant": {
+            "id": "meanrev_dev0.75_rsi40_stop1_r2",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.75,
+            "rsi_max": 40
+          },
+          "train": {
+            "n": 8,
+            "net": 104.09151425887467,
+            "return": 0.10409151425887467,
+            "winrate": 62.5,
+            "avg": 13.011439282359333,
+            "pf": 1.5962662829277547,
+            "dd": 0.13510317603151928,
+            "costs": 195.3189021075973
+          },
+          "validation": {
+            "n": 5,
+            "net": -134.97702025358217,
+            "return": -0.13497702025358216,
+            "winrate": 60.0,
+            "avg": -26.995404050716434,
+            "pf": 0.36687937338620746,
+            "dd": 0.1674585844542094,
+            "costs": 119.5844534968951
+          }
+        },
+        {
+          "rank": 13,
+          "variant": {
+            "id": "meanrev_dev0.75_rsi35_stop1_r1.5",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.75,
+            "rsi_max": 35
+          },
+          "train": {
+            "n": 7,
+            "net": 155.1436395030153,
+            "return": 0.1551436395030153,
+            "winrate": 71.42857142857143,
+            "avg": 22.163377071859326,
+            "pf": 2.2560196806482424,
+            "dd": 0.08408938375394703,
+            "costs": 170.66570264470667
+          },
+          "validation": {
+            "n": 3,
+            "net": -201.23424872494851,
+            "return": -0.2012342487249485,
+            "winrate": 33.33333333333333,
+            "avg": -67.07808290831618,
+            "pf": 0.056094486235230376,
+            "dd": 0.2131677197956665,
+            "costs": 72.13539991641605
+          }
+        },
+        {
+          "rank": 14,
+          "variant": {
+            "id": "meanrev_dev0.5_rsi40_stop1_r2",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.5,
+            "rsi_max": 40
+          },
+          "train": {
+            "n": 16,
+            "net": -12.388455633548332,
+            "return": -0.012388455633548331,
+            "winrate": 56.25,
+            "avg": -0.7742784770967708,
+            "pf": 0.9628926431140988,
+            "dd": 0.27908444890943696,
+            "costs": 392.84322482111725
+          },
+          "validation": {
+            "n": 7,
+            "net": -201.92275982253562,
+            "return": -0.2019227598225356,
+            "winrate": 57.14285714285714,
+            "avg": -28.84610854607652,
+            "pf": 0.36827074826114825,
+            "dd": 0.2737576321795168,
+            "costs": 168.6467612927273
+          }
+        },
+        {
+          "rank": 15,
+          "variant": {
+            "id": "meanrev_dev1_rsi35_stop1.5_r1.5",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.5,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 1.0,
+            "rsi_max": 35
+          },
+          "train": {
+            "n": 5,
+            "net": 22.65563955467924,
+            "return": 0.022655639554679242,
+            "winrate": 60.0,
+            "avg": 4.531127910935848,
+            "pf": 1.1477123401994629,
+            "dd": 0.11392365103943589,
+            "costs": 121.87316247230255
+          },
+          "validation": {
+            "n": 2,
+            "net": -272.1150329742418,
+            "return": -0.2721150329742418,
+            "winrate": 0.0,
+            "avg": -136.0575164871209,
+            "pf": 0.0,
+            "dd": 0.27211503297423767,
+            "costs": 48.35236817932129
+          }
+        },
+        {
+          "rank": 16,
+          "variant": {
+            "id": "meanrev_dev0.5_rsi35_stop1_r1.5",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.5,
+            "rsi_max": 35
+          },
+          "train": {
+            "n": 14,
+            "net": 21.75923978243694,
+            "return": 0.021759239782436938,
+            "winrate": 57.14285714285714,
+            "avg": 1.55423141303121,
+            "pf": 1.076941520992493,
+            "dd": 0.22807422533825572,
+            "costs": 343.2913242322026
+          },
+          "validation": {
+            "n": 4,
+            "net": -307.6760053211046,
+            "return": -0.30767600532110456,
+            "winrate": 25.0,
+            "avg": -76.91900133027615,
+            "pf": 0.03741444109457987,
+            "dd": 0.3195967485828883,
+            "costs": 96.54863565598775
+          }
+        },
+        {
+          "rank": 17,
+          "variant": {
+            "id": "meanrev_dev0.5_rsi30_stop1_r1.5",
+            "strategy": "VWAP_MEAN_REVERSION",
+            "ema_fast": 9,
+            "ema_slow": 21,
+            "stop_atr": 1.0,
+            "target_r": 1.5,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.5,
+            "rsi_max": 30
+          },
+          "train": {
+            "n": 13,
+            "net": 13.042777714398479,
+            "return": 0.013042777714398478,
+            "winrate": 53.84615384615385,
+            "avg": 1.0032905934152676,
+            "pf": 1.0461197709730106,
+            "dd": 0.22807422533825572,
+            "costs": 318.3805105943497
+          },
+          "validation": {
+            "n": 4,
+            "net": -410.0747695792074,
+            "return": -0.4100747695792074,
+            "winrate": 0.0,
+            "avg": -102.51869239480185,
+            "pf": 0.0,
+            "dd": 0.4100747695792088,
+            "costs": 97.01396984427316
+          }
+        },
+        {
+          "rank": 18,
+          "variant": {
+            "id": "vwapema_f12_s26_stop1_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 12,
+            "ema_slow": 26,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          },
+          "validation": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          }
+        },
+        {
+          "rank": 19,
+          "variant": {
+            "id": "vwapema_f12_s26_stop1.5_r2",
+            "strategy": "VWAP_EMA",
+            "ema_fast": 12,
+            "ema_slow": 26,
+            "stop_atr": 1.5,
+            "target_r": 2.0,
+            "volume_multiplier": 0.0,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          },
+          "validation": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          }
+        },
+        {
+          "rank": 20,
+          "variant": {
+            "id": "orb_f12_s26_stop1_r2_vol1.2",
+            "strategy": "OPENING_RANGE_BREAKOUT",
+            "ema_fast": 12,
+            "ema_slow": 26,
+            "stop_atr": 1.0,
+            "target_r": 2.0,
+            "volume_multiplier": 1.2,
+            "deviation_atr": 0.0,
+            "rsi_max": 0.0
+          },
+          "train": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          },
+          "validation": {
+            "n": 0,
+            "net": 0,
+            "return": 0.0,
+            "winrate": null,
+            "avg": null,
+            "pf": null,
+            "dd": 0.0,
+            "costs": 0
+          }
+        }
+      ]
     }
   ],
-  "updated_at_ist": "2026-12-16T10:40:47.310383+05:30",
+  "updated_at_ist": "2026-12-17T01:54:19.116788+05:30",
   "latest": {
     "experiment_version": "grid-v2",
-    "run_at_ist": "2026-12-16T10:40:47.310383+05:30",
-    "latest_data_date": "2026-12-15",
+    "run_at_ist": "2026-12-17T01:54:19.116788+05:30",
+    "latest_data_date": "2026-12-16",
     "interval": "15m",
-    "common_session_dates": 60,
+    "common_session_dates": 61,
     "variant_count": 20,
     "status": "NOT_QUALIFIED",
     "selected_variant": {
@@ -28329,13 +29061,13 @@
     },
     "validation_metrics": {
       "n": 10,
-      "net": 117.26599925358232,
-      "return": 0.11726599925358232,
+      "net": 117.00081208927568,
+      "return": 0.1170008120892757,
       "winrate": 60.0,
-      "avg": 11.726599925358233,
-      "pf": 1.279304359427548,
-      "dd": 0.1649498875652019,
-      "costs": 245.97222012287182
+      "avg": 11.700081208927568,
+      "pf": 1.2786727361818797,
+      "dd": 0.16495032431304577,
+      "costs": 245.9720874629597
     },
     "holdout_metrics": {
       "n": 6,
@@ -28373,13 +29105,13 @@
         },
         "validation": {
           "n": 10,
-          "net": 117.26599925358232,
-          "return": 0.11726599925358232,
+          "net": 117.00081208927568,
+          "return": 0.1170008120892757,
           "winrate": 60.0,
-          "avg": 11.726599925358233,
-          "pf": 1.279304359427548,
-          "dd": 0.1649498875652019,
-          "costs": 245.97222012287182
+          "avg": 11.700081208927568,
+          "pf": 1.2786727361818797,
+          "dd": 0.16495032431304577,
+          "costs": 245.9720874629597
         }
       },
       {
@@ -28475,13 +29207,13 @@
         },
         "validation": {
           "n": 22,
-          "net": 136.766944704081,
-          "return": 0.136766944704081,
+          "net": 136.4133618183388,
+          "return": 0.13641336181833882,
           "winrate": 45.45454545454545,
-          "avg": 6.216679304730954,
-          "pf": 1.1293691582750651,
-          "dd": 0.3396353016354991,
-          "costs": 544.4728713118166
+          "avg": 6.200607355379037,
+          "pf": 1.1290347008489092,
+          "dd": 0.3396364995935394,
+          "costs": 544.4726944319337
         }
       },
       {
@@ -28577,13 +29309,13 @@
         },
         "validation": {
           "n": 22,
-          "net": -83.30269453057743,
-          "return": -0.08330269453057743,
+          "net": -83.56788169488406,
+          "return": -0.08356788169488406,
           "winrate": 50.0,
-          "avg": -3.7864861150262468,
-          "pf": 0.9202459131217323,
-          "dd": 0.36910656783886026,
-          "costs": 543.1472711042048
+          "avg": -3.798540077040185,
+          "pf": 0.9199920226532391,
+          "dd": 0.3691075455071682,
+          "costs": 543.1471384442926
         }
       },
       {
@@ -28611,13 +29343,13 @@
         },
         "validation": {
           "n": 7,
-          "net": 191.03648628469944,
-          "return": 0.19103648628469944,
+          "net": 190.68290339895725,
+          "return": 0.19068290339895724,
           "winrate": 57.14285714285714,
-          "avg": 27.29092661209992,
-          "pf": 1.6509351730375315,
-          "dd": 0.2920649457466494,
-          "costs": 173.13238625511758
+          "avg": 27.240414771279607,
+          "pf": 1.64973037943297,
+          "dd": 0.29206597346249347,
+          "costs": 173.13220937523477
         }
       },
       {
