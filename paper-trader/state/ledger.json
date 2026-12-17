@@ -1,6 +1,6 @@
 {
   "starting_equity": 100000,
-  "equity": 99614.29,
+  "equity": 99535.92,
   "trades": [
     {
       "date": "2026-10-22",
@@ -228,6 +228,25 @@
       "estimated_costs": 24.84,
       "net_pnl": -85.05,
       "data_source": "Yahoo Finance via yfinance.download; unofficial; 15m OHLCV",
+      "execution_note": "Simulated from candle OHLC; intrabar ordering is unknowable; stop-first assumption."
+    },
+    {
+      "date": "2026-12-17",
+      "strategy": "VWAP-EMA Momentum v1",
+      "ticker": "ICICIBANK.NS",
+      "entry_time_ist": "2026-12-17T11:05:00+05:30",
+      "entry_price": 1654.9,
+      "exit_time_ist": "2026-12-17T11:15:00+05:30",
+      "exit_price": 1651.3286,
+      "quantity": 15,
+      "capital_deployed": 24823.5,
+      "stop_loss": 1651.3286,
+      "target": 1662.0429,
+      "exit_reason": "Stop-loss",
+      "gross_pnl": -53.57,
+      "estimated_costs": 24.8,
+      "net_pnl": -78.37,
+      "data_source": "Yahoo Finance via yfinance.download; unofficial; 5m OHLCV",
       "execution_note": "Simulated from candle OHLC; intrabar ordering is unknowable; stop-first assumption."
     }
   ],
@@ -656,6 +675,21 @@
         "15m: only 7/8 symbols passed; partial universe rejected."
       ],
       "status": "DATA_LIMITED"
+    },
+    {
+      "date": "2026-12-17",
+      "generated_at_ist": "2026-12-17T22:06:41.566425+05:30",
+      "trades": 1,
+      "gross_pnl": -53.57,
+      "estimated_costs": 24.8,
+      "net_pnl": -78.37,
+      "closing_equity": 99535.92,
+      "daily_return_pct": -0.0787,
+      "data_symbols_validated": 8,
+      "data_errors": [
+        "Validated all 8 watchlist symbols on the 5m grid."
+      ],
+      "status": "TRADED"
     }
   ],
   "created_at": "2026-10-20T00:00:00+05:30",
