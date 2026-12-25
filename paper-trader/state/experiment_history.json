@@ -32542,7 +32542,7 @@
     },
     {
       "experiment_version": "grid-v2",
-      "run_at_ist": "2026-12-24T23:24:17.972876+05:30",
+      "run_at_ist": "2026-12-25T23:24:30.059795+05:30",
       "latest_data_date": "2026-12-24",
       "interval": "5m",
       "common_session_dates": 20,
@@ -33270,13 +33270,14 @@
             "costs": 92.1987453004804
           }
         }
-      ]
+      ],
+      "repeat_check_count": 1
     }
   ],
-  "updated_at_ist": "2026-12-24T23:24:17.972876+05:30",
+  "updated_at_ist": "2026-12-25T23:24:30.059795+05:30",
   "latest": {
     "experiment_version": "grid-v2",
-    "run_at_ist": "2026-12-24T23:24:17.972876+05:30",
+    "run_at_ist": "2026-12-25T23:24:30.059795+05:30",
     "latest_data_date": "2026-12-24",
     "interval": "5m",
     "common_session_dates": 20,
